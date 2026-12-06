@@ -68,7 +68,13 @@ ZotWiki 采用 **单次 30 天 Pass**，到期即止，**没有自动续费**：
 
 ## 真实论文知识页示例
 
-[上线前补入：公开 arXiv 论文生成的 `wiki/*.md` 示例链接、Obsidian 阅读与 Bases 截图、Zotero 双向镜像截图]
+仓库已收录一套由正式版 `v0.19.1` 连接 `https://api.zotwiki.site` 跑出的 **DeepSeek 技术报告系列（V2 / V3 / R1）** 原始知识页，全部为插件直接输出、未经人工修改：
+
+- 系列总览与阅读证据说明：[examples/deepseek-series/README.md](examples/deepseek-series/README.md)
+- DeepSeek-V2（`text_pages`: 8 页，`image_pages`: 4 页）：[deepseek-v2.md](examples/deepseek-series/wiki/deepseek-v2.md)
+- DeepSeek-V3（`text_pages`: 8 页，`image_pages`: 4 页，含未读页边界声明）：[deepseek-v3.md](examples/deepseek-series/wiki/deepseek-v3.md)
+- DeepSeek-R1（`text_pages`: 38 页，`image_pages`: 7 页，含 v2 版本差异核对与附录 F 翻查）：[deepseek-r1.md](examples/deepseek-series/wiki/deepseek-r1.md)
+- Obsidian Bases 视图配置：[Pages.base](examples/deepseek-series/Pages.base)
 
 ## 反馈与联系
 

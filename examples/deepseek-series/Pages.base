@@ -1,0 +1,21 @@
+filters:
+  and:
+    - 'file.ext == "md"'
+    - 'file.inFolder("wiki")'
+formulas:
+  source_count: 'sources.length'
+properties:
+  formula.source_count:
+    displayName: Sources
+  note.title:
+    displayName: Title
+  note.status:
+    displayName: Status
+views:
+  - type: table
+    name: Knowledge pages
+    order:
+      - file.name
+      - note.title
+      - note.status
+      - formula.source_count
