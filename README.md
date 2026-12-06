@@ -28,6 +28,8 @@
 
 ## 三步开始使用
 
+![ZotWiki 免 API Key 邮箱登录与对话直改 Zotero 元数据](assets/gif3-login-and-metadata.gif)
+
 ### 第 1 步：下载并安装插件
 
 1. 打开本仓库右侧 [Releases](../../releases) 页面，下载最新版的 `zotwiki-<版本号>.xpi` 与 `SHA256SUMS`。
@@ -59,14 +61,16 @@ ZotWiki 采用 **单次 30 天 Pass**，到期即止，**没有自动续费**：
 | 商品形式 | 30 天 Pass（一次性卡密兑换，不自动续费，不叠加生效） |
 | 有效期限 | 兑换成功后 `30 × 24` 小时 |
 | 包含额度 | `100,000 Usage Credits`（内部整数用量单位，按实际模型输入、缓存与输出 token 结算） |
-| 购买方式 | 通过商户页面下单自动发卡（`ZW30-` 开头卡密），回到 Zotero 插件 `Settings -> Account` 兑换 |
-| 参考价格 | 标准价 ¥99 / 30 天；种子期早鸟价以当前商品页为准（请替换为实际链接与早鸟价） |
+| 购买方式 | 通过 [链动小铺官方商品页](https://wzyp.cn/item/6enhk3) 下单自动发卡（`ZW30-` 开头卡密），回到 Zotero 插件 `Settings -> Account` 兑换 |
+| 参考价格 | 标准价 ¥99 / 30 天；当前种子期早鸟价以 [商品页](https://wzyp.cn/item/6enhk3) 实时标注为准 |
 
 *实测用量参考*：[上线前补入公开 arXiv 论文实测数据，例如单篇 5 到 10 页含图表精读大致消耗的 Credits 区间]。
 
 **售后与退款规则**：付款与发卡由合作发卡平台处理，ZotWiki 不在插件内直接扣款。未兑换卡密在兑换前不记名且不会随时间过期；如遇发卡异常、重复下单或使用障碍，请通过下方反馈渠道提供订单号与排查信息，经人工复核确认退款后会撤销未兑换卡密或停用对应 Pass。
 
 ## 真实论文知识页示例
+
+![ZotWiki 视觉读图、Obsidian Bases 与 Zotero 双向镜像](assets/gif2-visual-wiki.gif)
 
 仓库已收录一套由正式版 `v0.19.1` 连接 `https://api.zotwiki.site` 跑出的 **DeepSeek 技术报告系列（V2 / V3 / R1）** 原始知识页，全部为插件直接输出、未经人工修改：
 
@@ -80,7 +84,7 @@ ZotWiki 采用 **单次 30 天 Pass**，到期即止，**没有自动续费**：
 
 - 问题反馈与功能建议：在本仓库提交 [Issues](../../issues)（请勿在公开 Issue 中粘贴邮箱验证码、完整卡密、私人 PDF 或本机敏感路径）。
 - 种子用户交流与售后群：[填入微信/QQ 群入口]
-- 联系邮箱：[填入 `support@zotwiki.site` 或维护者联系邮箱]
+- 联系邮箱：`support@zotwiki.site`
 
 ## English Summary
 
