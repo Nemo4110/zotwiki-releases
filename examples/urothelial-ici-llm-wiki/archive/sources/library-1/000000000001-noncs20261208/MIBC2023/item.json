@@ -1,0 +1,42 @@
+{
+  "libraryID": 1,
+  "itemKey": "MIBC2023",
+  "itemType": "journalArticle",
+  "title": "Expression-based subtypes define pathologic response to neoadjuvant immune-checkpoint inhibitors in muscle-invasive bladder cancer",
+  "publicationTitle": "Nature Communications",
+  "date": "2023-04-27",
+  "DOI": "10.1038/s41467-023-37568-9",
+  "creators": [
+    {
+      "creatorType": "author",
+      "firstName": "A. Gordon",
+      "lastName": "Robertson"
+    },
+    {
+      "creatorType": "author",
+      "firstName": "Khyati",
+      "lastName": "Meghani"
+    },
+    {
+      "creatorType": "author",
+      "firstName": "Lauren Folgosa",
+      "lastName": "Cooley"
+    }
+  ],
+  "tags": [
+    "immunotherapy",
+    "bladder-cancer",
+    "neoadjuvant"
+  ],
+  "metadataPath": "archive/sources/library-1/000000000001-noncs20261208/MIBC2023/item.json",
+  "attachments": [
+    {
+      "libraryID": 1,
+      "itemKey": "MIBCPDF2",
+      "parentItemKey": "MIBC2023",
+      "contentType": "application/pdf",
+      "title": "mibc-neoadjuvant-ici-2023.pdf",
+      "metadataPath": "archive/sources/library-1/000000000001-noncs20261208/MIBCPDF2/item.json"
+    }
+  ]
+}

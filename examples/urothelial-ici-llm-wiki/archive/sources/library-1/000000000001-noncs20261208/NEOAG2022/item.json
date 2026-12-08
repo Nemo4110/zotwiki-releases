@@ -1,0 +1,42 @@
+{
+  "libraryID": 1,
+  "itemKey": "NEOAG2022",
+  "itemType": "journalArticle",
+  "title": "Neoantigen-specific CD8 T cell responses in the peripheral blood following PD-L1 blockade might predict therapy outcome in metastatic urothelial carcinoma",
+  "publicationTitle": "Nature Communications",
+  "date": "2022-04-11",
+  "DOI": "10.1038/s41467-022-29342-0",
+  "creators": [
+    {
+      "creatorType": "author",
+      "firstName": "Jeppe Sejerø",
+      "lastName": "Holm"
+    },
+    {
+      "creatorType": "author",
+      "firstName": "Samuel A.",
+      "lastName": "Funt"
+    },
+    {
+      "creatorType": "author",
+      "firstName": "Sine Reker",
+      "lastName": "Hadrup"
+    }
+  ],
+  "tags": [
+    "immunotherapy",
+    "urothelial-carcinoma",
+    "neoantigen"
+  ],
+  "metadataPath": "archive/sources/library-1/000000000001-noncs20261208/NEOAG2022/item.json",
+  "attachments": [
+    {
+      "libraryID": 1,
+      "itemKey": "NEOAGPDF",
+      "parentItemKey": "NEOAG2022",
+      "contentType": "application/pdf",
+      "title": "neoantigen-cd8-muc-2022.pdf",
+      "metadataPath": "archive/sources/library-1/000000000001-noncs20261208/NEOAGPDF/item.json"
+    }
+  ]
+}

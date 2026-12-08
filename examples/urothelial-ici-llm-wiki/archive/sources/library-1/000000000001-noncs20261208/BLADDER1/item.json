@@ -1,0 +1,61 @@
+{
+  "libraryID": 1,
+  "itemKey": "BLADDER1",
+  "itemType": "journalArticle",
+  "title": "Predicting immunotherapy response of advanced bladder cancer through a meta-analysis of six independent cohorts",
+  "publicationTitle": "Nature Communications",
+  "date": "2025-02-04",
+  "DOI": "10.1038/s41467-025-56462-0",
+  "creators": [
+    {
+      "creatorType": "author",
+      "firstName": "Lilian Marie",
+      "lastName": "Boll"
+    },
+    {
+      "creatorType": "author",
+      "firstName": "Sergio",
+      "lastName": "Vázquez Montes de Oca"
+    },
+    {
+      "creatorType": "author",
+      "firstName": "Marta E.",
+      "lastName": "Camarena"
+    },
+    {
+      "creatorType": "author",
+      "firstName": "Robert",
+      "lastName": "Castelo"
+    },
+    {
+      "creatorType": "author",
+      "firstName": "Joaquim",
+      "lastName": "Bellmunt"
+    },
+    {
+      "creatorType": "author",
+      "firstName": "Júlia",
+      "lastName": "Perera-Bel"
+    },
+    {
+      "creatorType": "author",
+      "firstName": "M. Mar",
+      "lastName": "Albà"
+    }
+  ],
+  "tags": [
+    "immunotherapy",
+    "bladder-cancer"
+  ],
+  "metadataPath": "archive/sources/library-1/000000000001-noncs20261208/BLADDER1/item.json",
+  "attachments": [
+    {
+      "libraryID": 1,
+      "itemKey": "BLADPDF1",
+      "parentItemKey": "BLADDER1",
+      "contentType": "application/pdf",
+      "title": "bladder-immunotherapy-2025.pdf",
+      "metadataPath": "archive/sources/library-1/000000000001-noncs20261208/BLADPDF1/item.json"
+    }
+  ]
+}
